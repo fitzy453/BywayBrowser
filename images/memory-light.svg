@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 234" width="860" height="234" role="img" font-family="'Segoe UI',system-ui,-apple-system,sans-serif">
+<title>Memory in use with the same ten pages open</title>
+<text x="0" y="22" font-size="19" font-weight="600" fill="#1f2328">Memory in use with the same ten pages open</text>
+<text x="0" y="45" font-size="14" fill="#59636e">Task Manager&#x27;s Memory figure, averaged over the first two and a half minutes. Shorter is lighter.</text>
+<path d="M80 66h352.9a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-352.9z" fill="#d4602a"/>
+<text x="66" y="82" font-size="15" text-anchor="end" fill="#1f2328" font-weight="600">Byway</text>
+<text x="446.9" y="82" font-size="15" fill="#1f2328" font-weight="600">227 MB</text>
+<path d="M80 106h601.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-601.4z" fill="#8c959f"/>
+<text x="66" y="122" font-size="15" text-anchor="end" fill="#1f2328" font-weight="400">Edge</text>
+<text x="695.4" y="122" font-size="15" fill="#1f2328" font-weight="400">385 MB</text>
+<path d="M80 146h612.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-612.4z" fill="#8c959f"/>
+<text x="66" y="162" font-size="15" text-anchor="end" fill="#1f2328" font-weight="400">Brave</text>
+<text x="706.4" y="162" font-size="15" fill="#1f2328" font-weight="400">392 MB</text>
+<path d="M80 186h658.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-658.0z" fill="#8c959f"/>
+<text x="66" y="202" font-size="15" text-anchor="end" fill="#1f2328" font-weight="400">Chrome</text>
+<text x="752.0" y="202" font-size="15" fill="#1f2328" font-weight="400">421 MB</text>
+<path d="M80 57V225" stroke="#d1d9e0" stroke-width="1"/></svg>
