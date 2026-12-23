@@ -90,11 +90,11 @@ watching starts to play, Byway can lower the others for you.
 
 1. **[Download Byway](https://github.com/fitzy453/BywayBrowser/releases/latest/download/BywayBrowser-win-x64.zip)**, right-click the file and choose **Extract All**.
 2. Open the new folder and double-click **Install Byway**.
-3. Byway opens and shows you around. It copies your bookmarks and history from the browser you use now, then helps you bring your passwords, pick a look and make Byway your main browser. Skip anything you like.
+3. Byway opens and shows you around. Choose which bookmarks to bring from the browser you use now, copy your history and passwords, pick a look and make Byway your main browser. Skip anything you like.
 
 <table>
 <tr>
-<td width="50%"><img src="images/setup-bring.png" alt="Setup, step two: copy bookmarks, history and passwords from your old browser"></td>
+<td width="50%"><img src="images/setup-bring.png" alt="Setup, step two: tick the bookmarks and folders you want to bring from your old browser"></td>
 <td width="50%"><img src="images/setup-look.png" alt="Setup, step three: pick a look, tab position, start page and search engine"></td>
 </tr>
 </table>
@@ -115,12 +115,16 @@ No. Setup copies your things and leaves the originals where they are. Keep both 
 
 **Does Byway collect anything about me?**<br>
 No. There's no account, and your history, bookmarks and passwords are kept on your PC. Byway goes
-online to fetch its blocking lists and for features you use, such as search suggestions
+online to fetch its blocking lists, to look for a new version here on GitHub, and for features you use, such as search suggestions
 (DuckDuckGo, unless you pick another) and translation (Google). The Microsoft engine underneath
 follows your Windows privacy settings.
 
 **How do I update it?**<br>
-Close Byway, download the newest version here and run **Install Byway** again. Everything you saved stays.
+Byway looks here for a new version once a day and asks before it downloads anything. Click **Install
+and restart** and your tabs come back. You can switch the daily check off in Settings.
+
+Still on version 0.1.0? That one can't update itself: close Byway, download the newest version here and
+run **Install Byway** again. Everything you saved stays, and it's the last time you need to.
 
 **How do I remove it?**<br>
 Close Byway and open the extracted folder. Click the address bar at the top of the folder window, type `powershell` and press Enter. Then paste this:
